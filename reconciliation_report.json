@@ -1,0 +1,3347 @@
+{
+    "matched_pairs": [
+        {
+            "A_transaction": "a_o584106",
+            "B_transaction": "b_t916305",
+            "time_difference_seconds": 1.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_m184148",
+            "B_transaction": "b_n452629",
+            "time_difference_seconds": 1.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_g665427",
+            "B_transaction": "b_b137736",
+            "time_difference_seconds": 2.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_k350280",
+            "B_transaction": "b_m219368",
+            "time_difference_seconds": 2.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_e693830",
+            "B_transaction": "b_p504564",
+            "time_difference_seconds": 2.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_r498138",
+            "B_transaction": "b_c531128",
+            "time_difference_seconds": 2.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_l172132",
+            "B_transaction": "b_o248455",
+            "time_difference_seconds": 3.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_e787926",
+            "B_transaction": "b_k269127",
+            "time_difference_seconds": 3.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_j810526",
+            "B_transaction": "b_n154551",
+            "time_difference_seconds": 3.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_u954628",
+            "B_transaction": "b_p125186",
+            "time_difference_seconds": 3.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_c332823",
+            "B_transaction": "b_k430414",
+            "time_difference_seconds": 3.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_z409355",
+            "B_transaction": "b_k188154",
+            "time_difference_seconds": 3.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_w543143",
+            "B_transaction": "b_z126047",
+            "time_difference_seconds": 4.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_m649414",
+            "B_transaction": "b_o562138",
+            "time_difference_seconds": 4.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_q777513",
+            "B_transaction": "b_w662279",
+            "time_difference_seconds": 4.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_z309159",
+            "B_transaction": "b_y491895",
+            "time_difference_seconds": 4.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_r163182",
+            "B_transaction": "b_u228719",
+            "time_difference_seconds": 4.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_k207175",
+            "B_transaction": "b_d887057",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_q898975",
+            "B_transaction": "b_l443174",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_u437902",
+            "B_transaction": "b_w753694",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_k290672",
+            "B_transaction": "b_m120297",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_g755900",
+            "B_transaction": "b_o338999",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_k903373",
+            "B_transaction": "b_a343709",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_o505426",
+            "B_transaction": "b_e596423",
+            "time_difference_seconds": 5.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_h246316",
+            "B_transaction": "b_m407979",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_y530728",
+            "B_transaction": "b_y867747",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_x166645",
+            "B_transaction": "b_e753987",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_k916964",
+            "B_transaction": "b_t757641",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_j485397",
+            "B_transaction": "b_l622367",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_g488712",
+            "B_transaction": "b_p941225",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_x686716",
+            "B_transaction": "b_l758250",
+            "time_difference_seconds": 6.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_x803204",
+            "B_transaction": "b_g881285",
+            "time_difference_seconds": 7.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_e626690",
+            "B_transaction": "b_n423950",
+            "time_difference_seconds": 7.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_q658198",
+            "B_transaction": "b_r420860",
+            "time_difference_seconds": 7.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_v781446",
+            "B_transaction": "b_o556074",
+            "time_difference_seconds": 8.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_c824586",
+            "B_transaction": "b_near_q973061",
+            "time_difference_seconds": 8.0,
+            "amount_difference": 0.3
+        },
+        {
+            "A_transaction": "a_w416869",
+            "B_transaction": "b_a968742",
+            "time_difference_seconds": 8.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_t725084",
+            "B_transaction": "b_r147144",
+            "time_difference_seconds": 9.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_j308894",
+            "B_transaction": "b_e209442",
+            "time_difference_seconds": 9.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_h971084",
+            "B_transaction": "b_p771531",
+            "time_difference_seconds": 10.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_m443254",
+            "B_transaction": "b_y921421",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_m504832",
+            "B_transaction": "b_b198400",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_c197758",
+            "B_transaction": "b_d513810",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_s783501",
+            "B_transaction": "b_u828275",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_r630041",
+            "B_transaction": "b_t391511",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_d653815",
+            "B_transaction": "b_o715175",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_w694316",
+            "B_transaction": "b_v508094",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_e166340",
+            "B_transaction": "b_o388742",
+            "time_difference_seconds": 11.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_t592738",
+            "B_transaction": "b_c349892",
+            "time_difference_seconds": 12.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_t362801",
+            "B_transaction": "b_z171615",
+            "time_difference_seconds": 12.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_m575679",
+            "B_transaction": "b_h955730",
+            "time_difference_seconds": 12.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_c119927",
+            "B_transaction": "b_a359591",
+            "time_difference_seconds": 12.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_h218959",
+            "B_transaction": "b_s620284",
+            "time_difference_seconds": 12.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_h781725",
+            "B_transaction": "b_c796260",
+            "time_difference_seconds": 13.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_h824156",
+            "B_transaction": "b_p185327",
+            "time_difference_seconds": 13.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_e502219",
+            "B_transaction": "b_z380353",
+            "time_difference_seconds": 13.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_g706403",
+            "B_transaction": "b_h947881",
+            "time_difference_seconds": 13.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_s973844",
+            "B_transaction": "b_y874463",
+            "time_difference_seconds": 13.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_m479580",
+            "B_transaction": "b_k780285",
+            "time_difference_seconds": 14.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_r593699",
+            "B_transaction": "b_s930269",
+            "time_difference_seconds": 14.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_r607868",
+            "B_transaction": "b_s917506",
+            "time_difference_seconds": 15.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_p725726",
+            "B_transaction": "b_m761146",
+            "time_difference_seconds": 15.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_p932291",
+            "B_transaction": "b_r753319",
+            "time_difference_seconds": 16.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_h997004",
+            "B_transaction": "b_l590258",
+            "time_difference_seconds": 16.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_b340174",
+            "B_transaction": "b_s868765",
+            "time_difference_seconds": 17.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_i600935",
+            "B_transaction": "b_d493913",
+            "time_difference_seconds": 17.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_b401601",
+            "B_transaction": "b_x132841",
+            "time_difference_seconds": 17.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_b572407",
+            "B_transaction": "b_w818542",
+            "time_difference_seconds": 17.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_e308727",
+            "B_transaction": "b_b734406",
+            "time_difference_seconds": 17.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_p339220",
+            "B_transaction": "b_h388909",
+            "time_difference_seconds": 18.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_w177077",
+            "B_transaction": "b_g823528",
+            "time_difference_seconds": 18.0,
+            "amount_difference": 0.07
+        },
+        {
+            "A_transaction": "a_r308496",
+            "B_transaction": "b_s591877",
+            "time_difference_seconds": 19.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_r413921",
+            "B_transaction": "b_p488846",
+            "time_difference_seconds": 19.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_s681242",
+            "B_transaction": "b_z809027",
+            "time_difference_seconds": 19.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_n633188",
+            "B_transaction": "b_a800512",
+            "time_difference_seconds": 19.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_f551914",
+            "B_transaction": "b_j896739",
+            "time_difference_seconds": 19.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_y823688",
+            "B_transaction": "b_l932975",
+            "time_difference_seconds": 20.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_s398151",
+            "B_transaction": "b_l295771",
+            "time_difference_seconds": 20.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_q256130",
+            "B_transaction": "b_s545362",
+            "time_difference_seconds": 20.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_k502491",
+            "B_transaction": "b_r347050",
+            "time_difference_seconds": 20.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_r864544",
+            "B_transaction": "b_p648004",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_m774079",
+            "B_transaction": "b_l264348",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_v542666",
+            "B_transaction": "b_z227630",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_s692683",
+            "B_transaction": "b_w513710",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_q547470",
+            "B_transaction": "b_l353674",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_p801978",
+            "B_transaction": "b_w260282",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_u838083",
+            "B_transaction": "b_r930009",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_u366314",
+            "B_transaction": "b_r492291",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_e726258",
+            "B_transaction": "b_q972471",
+            "time_difference_seconds": 21.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_p945664",
+            "B_transaction": "b_o450527",
+            "time_difference_seconds": 22.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_c247594",
+            "B_transaction": "b_q485758",
+            "time_difference_seconds": 22.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_v515032",
+            "B_transaction": "b_g166232",
+            "time_difference_seconds": 23.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_n470774",
+            "B_transaction": "b_c265610",
+            "time_difference_seconds": 23.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_c711046",
+            "B_transaction": "b_g999448",
+            "time_difference_seconds": 23.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_t804667",
+            "B_transaction": "b_near_s786711",
+            "time_difference_seconds": 23.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_o450996",
+            "B_transaction": "b_s374160",
+            "time_difference_seconds": 23.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_o437408",
+            "B_transaction": "b_y225653",
+            "time_difference_seconds": 24.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_f731661",
+            "B_transaction": "b_q785595",
+            "time_difference_seconds": 24.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_t653408",
+            "B_transaction": "b_o882339",
+            "time_difference_seconds": 24.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_e299122",
+            "B_transaction": "b_j245075",
+            "time_difference_seconds": 25.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_o431535",
+            "B_transaction": "b_a477372",
+            "time_difference_seconds": 25.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_y587282",
+            "B_transaction": "b_near_h645380",
+            "time_difference_seconds": 25.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_o628313",
+            "B_transaction": "b_m512262",
+            "time_difference_seconds": 25.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_p116495",
+            "B_transaction": "b_p541019",
+            "time_difference_seconds": 25.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_l420015",
+            "B_transaction": "b_k997678",
+            "time_difference_seconds": 26.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_w219971",
+            "B_transaction": "b_v412082",
+            "time_difference_seconds": 26.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_u974628",
+            "B_transaction": "b_f970933",
+            "time_difference_seconds": 27.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_s708093",
+            "B_transaction": "b_j382943",
+            "time_difference_seconds": 27.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_q626169",
+            "B_transaction": "b_d388831",
+            "time_difference_seconds": 27.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_j686072",
+            "B_transaction": "b_d279305",
+            "time_difference_seconds": 27.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_l926823",
+            "B_transaction": "b_w789009",
+            "time_difference_seconds": 27.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_w960778",
+            "B_transaction": "b_s700007",
+            "time_difference_seconds": 27.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_r903035",
+            "B_transaction": "b_g145317",
+            "time_difference_seconds": 28.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_c184714",
+            "B_transaction": "b_y872642",
+            "time_difference_seconds": 28.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_g400009",
+            "B_transaction": "b_k751225",
+            "time_difference_seconds": 28.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_l644103",
+            "B_transaction": "b_a319347",
+            "time_difference_seconds": 28.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_g694731",
+            "B_transaction": "b_o583008",
+            "time_difference_seconds": 29.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_b714953",
+            "B_transaction": "b_i673687",
+            "time_difference_seconds": 29.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_b711868",
+            "B_transaction": "b_n996933",
+            "time_difference_seconds": 29.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_r384303",
+            "B_transaction": "b_x898355",
+            "time_difference_seconds": 29.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_b109717",
+            "B_transaction": "b_l441980",
+            "time_difference_seconds": 29.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_w546815",
+            "B_transaction": "b_p570436",
+            "time_difference_seconds": 30.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_p145649",
+            "B_transaction": "b_t680215",
+            "time_difference_seconds": 31.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_z253591",
+            "B_transaction": "b_q277387",
+            "time_difference_seconds": 31.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_g189771",
+            "B_transaction": "b_w151233",
+            "time_difference_seconds": 32.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_o533321",
+            "B_transaction": "b_j708806",
+            "time_difference_seconds": 32.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_n701253",
+            "B_transaction": "b_q289708",
+            "time_difference_seconds": 32.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_y267082",
+            "B_transaction": "b_a751623",
+            "time_difference_seconds": 32.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_x862736",
+            "B_transaction": "b_w854480",
+            "time_difference_seconds": 32.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_dup_i956156",
+            "B_transaction": "b_m896000",
+            "time_difference_seconds": 32.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_u632323",
+            "B_transaction": "b_c900928",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_r891952",
+            "B_transaction": "b_n380531",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_s679364",
+            "B_transaction": "b_d490570",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_b576919",
+            "B_transaction": "b_e589871",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_x151426",
+            "B_transaction": "b_e783344",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_v646781",
+            "B_transaction": "b_o427628",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_n573489",
+            "B_transaction": "b_s846951",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_a352356",
+            "B_transaction": "b_o232849",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_r612036",
+            "B_transaction": "b_j859813",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_t746624",
+            "B_transaction": "b_r943570",
+            "time_difference_seconds": 33.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_e348237",
+            "B_transaction": "b_l533318",
+            "time_difference_seconds": 34.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_x237795",
+            "B_transaction": "b_f296757",
+            "time_difference_seconds": 34.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_f956572",
+            "B_transaction": "b_a550263",
+            "time_difference_seconds": 34.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_r387782",
+            "B_transaction": "b_d627500",
+            "time_difference_seconds": 34.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_r916449",
+            "B_transaction": "b_y528399",
+            "time_difference_seconds": 35.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_g167348",
+            "B_transaction": "b_y244911",
+            "time_difference_seconds": 35.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_r128276",
+            "B_transaction": "b_i795117",
+            "time_difference_seconds": 35.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_n870214",
+            "B_transaction": "b_b415955",
+            "time_difference_seconds": 35.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_a148225",
+            "B_transaction": "b_q734266",
+            "time_difference_seconds": 35.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_c651613",
+            "B_transaction": "b_v305874",
+            "time_difference_seconds": 35.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_a238205",
+            "B_transaction": "b_i901838",
+            "time_difference_seconds": 36.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_v200018",
+            "B_transaction": "b_h941034",
+            "time_difference_seconds": 36.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_i835911",
+            "B_transaction": "b_f613681",
+            "time_difference_seconds": 37.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_s751194",
+            "B_transaction": "b_f545348",
+            "time_difference_seconds": 37.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_k258290",
+            "B_transaction": "b_x185080",
+            "time_difference_seconds": 37.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_j177103",
+            "B_transaction": "b_m268799",
+            "time_difference_seconds": 37.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_n471507",
+            "B_transaction": "b_t640206",
+            "time_difference_seconds": 38.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_s859489",
+            "B_transaction": "b_n595354",
+            "time_difference_seconds": 38.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_l413118",
+            "B_transaction": "b_r326818",
+            "time_difference_seconds": 39.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_r223481",
+            "B_transaction": "b_d664796",
+            "time_difference_seconds": 39.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_g711680",
+            "B_transaction": "b_a240162",
+            "time_difference_seconds": 39.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_t875232",
+            "B_transaction": "b_x336405",
+            "time_difference_seconds": 39.0,
+            "amount_difference": 0.07
+        },
+        {
+            "A_transaction": "a_c678856",
+            "B_transaction": "b_w359427",
+            "time_difference_seconds": 40.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_p667296",
+            "B_transaction": "b_t205823",
+            "time_difference_seconds": 40.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_y937665",
+            "B_transaction": "b_e985300",
+            "time_difference_seconds": 40.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_m536196",
+            "B_transaction": "b_x776718",
+            "time_difference_seconds": 40.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_w120480",
+            "B_transaction": "b_f651117",
+            "time_difference_seconds": 41.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_m859359",
+            "B_transaction": "b_h360843",
+            "time_difference_seconds": 41.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_n296412",
+            "B_transaction": "b_g234695",
+            "time_difference_seconds": 41.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_l224395",
+            "B_transaction": "b_w569086",
+            "time_difference_seconds": 41.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_t732209",
+            "B_transaction": "b_m348888",
+            "time_difference_seconds": 41.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_r665158",
+            "B_transaction": "b_c804138",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_q363626",
+            "B_transaction": "b_r939519",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_n786587",
+            "B_transaction": "b_b569228",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_d183958",
+            "B_transaction": "b_s887619",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_y704788",
+            "B_transaction": "b_i324048",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_j858414",
+            "B_transaction": "b_y290611",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_b401036",
+            "B_transaction": "b_m236405",
+            "time_difference_seconds": 42.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_h989545",
+            "B_transaction": "b_z730314",
+            "time_difference_seconds": 43.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_g410636",
+            "B_transaction": "b_z329587",
+            "time_difference_seconds": 44.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_n536740",
+            "B_transaction": "b_j127702",
+            "time_difference_seconds": 44.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_o204555",
+            "B_transaction": "b_t775586",
+            "time_difference_seconds": 45.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_k753534",
+            "B_transaction": "b_s325683",
+            "time_difference_seconds": 45.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_i492483",
+            "B_transaction": "b_n747442",
+            "time_difference_seconds": 45.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_e405420",
+            "B_transaction": "b_q770842",
+            "time_difference_seconds": 45.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_l563864",
+            "B_transaction": "b_c124898",
+            "time_difference_seconds": 45.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_w479358",
+            "B_transaction": "b_o846840",
+            "time_difference_seconds": 45.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_h107540",
+            "B_transaction": "b_g774497",
+            "time_difference_seconds": 46.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_v976566",
+            "B_transaction": "b_q908881",
+            "time_difference_seconds": 46.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_e402020",
+            "B_transaction": "b_f120613",
+            "time_difference_seconds": 46.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_v352528",
+            "B_transaction": "b_u444427",
+            "time_difference_seconds": 46.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_f378258",
+            "B_transaction": "b_w385705",
+            "time_difference_seconds": 46.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_x652108",
+            "B_transaction": "b_t972413",
+            "time_difference_seconds": 46.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_z577110",
+            "B_transaction": "b_i429593",
+            "time_difference_seconds": 47.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_r127529",
+            "B_transaction": "b_m512507",
+            "time_difference_seconds": 47.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_v945362",
+            "B_transaction": "b_p288994",
+            "time_difference_seconds": 47.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_w969226",
+            "B_transaction": "b_v742307",
+            "time_difference_seconds": 47.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_j606404",
+            "B_transaction": "b_t573176",
+            "time_difference_seconds": 47.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_k369826",
+            "B_transaction": "b_m682990",
+            "time_difference_seconds": 47.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_t938141",
+            "B_transaction": "b_i169719",
+            "time_difference_seconds": 48.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_o196126",
+            "B_transaction": "b_o900853",
+            "time_difference_seconds": 48.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_m923975",
+            "B_transaction": "b_c436717",
+            "time_difference_seconds": 48.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_s301629",
+            "B_transaction": "b_d667296",
+            "time_difference_seconds": 49.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_k753425",
+            "B_transaction": "b_e782149",
+            "time_difference_seconds": 49.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_x597732",
+            "B_transaction": "b_a922010",
+            "time_difference_seconds": 49.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_i535673",
+            "B_transaction": "b_o897361",
+            "time_difference_seconds": 49.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_b350021",
+            "B_transaction": "b_a367594",
+            "time_difference_seconds": 49.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_d503906",
+            "B_transaction": "b_d542010",
+            "time_difference_seconds": 50.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_y486814",
+            "B_transaction": "b_j788607",
+            "time_difference_seconds": 50.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_y606983",
+            "B_transaction": "b_s752416",
+            "time_difference_seconds": 50.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_b446479",
+            "B_transaction": "b_near_f480514",
+            "time_difference_seconds": 51.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_t399449",
+            "B_transaction": "b_v964549",
+            "time_difference_seconds": 51.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_k929822",
+            "B_transaction": "b_l144189",
+            "time_difference_seconds": 52.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_x813813",
+            "B_transaction": "b_d164103",
+            "time_difference_seconds": 52.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_f575763",
+            "B_transaction": "b_x746329",
+            "time_difference_seconds": 54.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_q409222",
+            "B_transaction": "b_q160843",
+            "time_difference_seconds": 54.0,
+            "amount_difference": 0.3
+        },
+        {
+            "A_transaction": "a_l380310",
+            "B_transaction": "b_near_q352013",
+            "time_difference_seconds": 54.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_k939482",
+            "B_transaction": "b_s369478",
+            "time_difference_seconds": 55.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_d908977",
+            "B_transaction": "b_t543646",
+            "time_difference_seconds": 55.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_w834233",
+            "B_transaction": "b_o817052",
+            "time_difference_seconds": 55.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_b243693",
+            "B_transaction": "b_u335129",
+            "time_difference_seconds": 55.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_dup_p429445",
+            "B_transaction": "b_b849111",
+            "time_difference_seconds": 55.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_p120324",
+            "B_transaction": "b_d694832",
+            "time_difference_seconds": 56.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_a440544",
+            "B_transaction": "b_o457984",
+            "time_difference_seconds": 57.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_m955015",
+            "B_transaction": "b_u419229",
+            "time_difference_seconds": 57.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_x718226",
+            "B_transaction": "b_v622014",
+            "time_difference_seconds": 58.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_l163491",
+            "B_transaction": "b_s600104",
+            "time_difference_seconds": 58.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_r454992",
+            "B_transaction": "b_h942433",
+            "time_difference_seconds": 58.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_c676713",
+            "B_transaction": "b_p827805",
+            "time_difference_seconds": 58.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_c723939",
+            "B_transaction": "b_w235954",
+            "time_difference_seconds": 59.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_f678805",
+            "B_transaction": "b_a652127",
+            "time_difference_seconds": 59.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_u996840",
+            "B_transaction": "b_j563059",
+            "time_difference_seconds": 59.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_l518084",
+            "B_transaction": "b_e813184",
+            "time_difference_seconds": 59.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_h267457",
+            "B_transaction": "b_e142707",
+            "time_difference_seconds": 59.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_q590755",
+            "B_transaction": "b_v821825",
+            "time_difference_seconds": 59.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_h274389",
+            "B_transaction": "b_j980597",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_q303322",
+            "B_transaction": "b_z651114",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_p829884",
+            "B_transaction": "b_d695881",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_z815054",
+            "B_transaction": "b_e186377",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_y678083",
+            "B_transaction": "b_d626732",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_k736129",
+            "B_transaction": "b_l141889",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_dup_p703853",
+            "B_transaction": "b_i204843",
+            "time_difference_seconds": 60.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_n462479",
+            "B_transaction": "b_g202583",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_l596249",
+            "B_transaction": "b_i716134",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_h226516",
+            "B_transaction": "b_m519721",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_m528625",
+            "B_transaction": "b_t280656",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_s486831",
+            "B_transaction": "b_f293961",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_q772124",
+            "B_transaction": "b_h531856",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_s792764",
+            "B_transaction": "b_i377715",
+            "time_difference_seconds": 61.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_h805477",
+            "B_transaction": "b_f534926",
+            "time_difference_seconds": 62.0,
+            "amount_difference": 0.07
+        },
+        {
+            "A_transaction": "a_c408528",
+            "B_transaction": "b_o241219",
+            "time_difference_seconds": 62.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_a217301",
+            "B_transaction": "b_s593056",
+            "time_difference_seconds": 63.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_y755087",
+            "B_transaction": "b_x851241",
+            "time_difference_seconds": 63.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_c574001",
+            "B_transaction": "b_k532992",
+            "time_difference_seconds": 63.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_o659024",
+            "B_transaction": "b_m274470",
+            "time_difference_seconds": 63.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_s391704",
+            "B_transaction": "b_k749667",
+            "time_difference_seconds": 64.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_v961322",
+            "B_transaction": "b_k991003",
+            "time_difference_seconds": 64.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_i403507",
+            "B_transaction": "b_z668592",
+            "time_difference_seconds": 64.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_r720407",
+            "B_transaction": "b_w915629",
+            "time_difference_seconds": 64.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_r527809",
+            "B_transaction": "b_o463276",
+            "time_difference_seconds": 65.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_g262246",
+            "B_transaction": "b_i733000",
+            "time_difference_seconds": 65.0,
+            "amount_difference": 0.0
+        },
+        {
+            "A_transaction": "a_g930541",
+            "B_transaction": "b_near_i889834",
+            "time_difference_seconds": 65.0,
+            "amount_difference": 0.07
+        },
+        {
+            "A_transaction": "a_c424314",
+            "B_transaction": "b_c658605",
+            "time_difference_seconds": 65.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_s204837",
+            "B_transaction": "b_s922329",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_r446859",
+            "B_transaction": "b_r672100",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_j947903",
+            "B_transaction": "b_v176143",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_n240440",
+            "B_transaction": "b_x271940",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_b901467",
+            "B_transaction": "b_f883566",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_c785491",
+            "B_transaction": "b_v404062",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_h979414",
+            "B_transaction": "b_q637497",
+            "time_difference_seconds": 66.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_r837715",
+            "B_transaction": "b_b335333",
+            "time_difference_seconds": 67.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_t763829",
+            "B_transaction": "b_y945098",
+            "time_difference_seconds": 67.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_b965322",
+            "B_transaction": "b_z956859",
+            "time_difference_seconds": 67.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_d153063",
+            "B_transaction": "b_y692240",
+            "time_difference_seconds": 67.0,
+            "amount_difference": 0.14
+        },
+        {
+            "A_transaction": "a_x715336",
+            "B_transaction": "b_x259270",
+            "time_difference_seconds": 67.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_v785197",
+            "B_transaction": "b_b379995",
+            "time_difference_seconds": 68.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_z141832",
+            "B_transaction": "b_h765578",
+            "time_difference_seconds": 68.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_i888539",
+            "B_transaction": "b_e414709",
+            "time_difference_seconds": 68.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_n119651",
+            "B_transaction": "b_w727523",
+            "time_difference_seconds": 68.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_j999197",
+            "B_transaction": "b_f823459",
+            "time_difference_seconds": 68.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_x950132",
+            "B_transaction": "b_o677673",
+            "time_difference_seconds": 69.0,
+            "amount_difference": 0.06
+        },
+        {
+            "A_transaction": "a_s476395",
+            "B_transaction": "b_m468431",
+            "time_difference_seconds": 69.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_w899444",
+            "B_transaction": "b_s362654",
+            "time_difference_seconds": 69.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_z180657",
+            "B_transaction": "b_m514961",
+            "time_difference_seconds": 69.0,
+            "amount_difference": 0.07
+        },
+        {
+            "A_transaction": "a_b131244",
+            "B_transaction": "b_q609288",
+            "time_difference_seconds": 70.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_v663054",
+            "B_transaction": "b_w844935",
+            "time_difference_seconds": 70.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_e236306",
+            "B_transaction": "b_w141825",
+            "time_difference_seconds": 70.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_w576086",
+            "B_transaction": "b_d627011",
+            "time_difference_seconds": 71.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_v854024",
+            "B_transaction": "b_t161331",
+            "time_difference_seconds": 71.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_r859782",
+            "B_transaction": "b_x275921",
+            "time_difference_seconds": 71.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_t189083",
+            "B_transaction": "b_x107806",
+            "time_difference_seconds": 72.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_d373903",
+            "B_transaction": "b_h530366",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_x282480",
+            "B_transaction": "b_z238429",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_b316881",
+            "B_transaction": "b_d838673",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_b108060",
+            "B_transaction": "b_d894392",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_f386042",
+            "B_transaction": "b_n852982",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_a373453",
+            "B_transaction": "b_p164171",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_t837954",
+            "B_transaction": "b_l640887",
+            "time_difference_seconds": 73.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_c564656",
+            "B_transaction": "b_y212669",
+            "time_difference_seconds": 74.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_s434394",
+            "B_transaction": "b_y480034",
+            "time_difference_seconds": 74.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_f872343",
+            "B_transaction": "b_m140044",
+            "time_difference_seconds": 75.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_b178686",
+            "B_transaction": "b_c900881",
+            "time_difference_seconds": 75.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_y401198",
+            "B_transaction": "b_j299803",
+            "time_difference_seconds": 75.0,
+            "amount_difference": 0.15
+        },
+        {
+            "A_transaction": "a_s303880",
+            "B_transaction": "b_x554025",
+            "time_difference_seconds": 76.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_i221035",
+            "B_transaction": "b_w833400",
+            "time_difference_seconds": 77.0,
+            "amount_difference": 0.03
+        },
+        {
+            "A_transaction": "a_g517821",
+            "B_transaction": "b_b180934",
+            "time_difference_seconds": 77.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_j703766",
+            "B_transaction": "b_h509489",
+            "time_difference_seconds": 77.0,
+            "amount_difference": 0.09
+        },
+        {
+            "A_transaction": "a_w794299",
+            "B_transaction": "b_s972545",
+            "time_difference_seconds": 77.0,
+            "amount_difference": 0.17
+        },
+        {
+            "A_transaction": "a_x223014",
+            "B_transaction": "b_t660991",
+            "time_difference_seconds": 77.0,
+            "amount_difference": 0.02
+        },
+        {
+            "A_transaction": "a_o573866",
+            "B_transaction": "b_x838248",
+            "time_difference_seconds": 78.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_v571778",
+            "B_transaction": "b_d550348",
+            "time_difference_seconds": 78.0,
+            "amount_difference": 0.3
+        },
+        {
+            "A_transaction": "a_a418635",
+            "B_transaction": "b_l781826",
+            "time_difference_seconds": 79.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_e792282",
+            "B_transaction": "b_c296418",
+            "time_difference_seconds": 79.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_b520040",
+            "B_transaction": "b_t195941",
+            "time_difference_seconds": 80.0,
+            "amount_difference": 0.29
+        },
+        {
+            "A_transaction": "a_t640546",
+            "B_transaction": "b_r678874",
+            "time_difference_seconds": 80.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_w313795",
+            "B_transaction": "b_b150863",
+            "time_difference_seconds": 80.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_m911131",
+            "B_transaction": "b_r395802",
+            "time_difference_seconds": 80.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_dup_x828716",
+            "B_transaction": "b_b885127",
+            "time_difference_seconds": 80.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_d470858",
+            "B_transaction": "b_q498377",
+            "time_difference_seconds": 81.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_q778998",
+            "B_transaction": "b_u607791",
+            "time_difference_seconds": 81.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_i624783",
+            "B_transaction": "b_s240939",
+            "time_difference_seconds": 81.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_k436653",
+            "B_transaction": "b_w130603",
+            "time_difference_seconds": 81.0,
+            "amount_difference": 0.27
+        },
+        {
+            "A_transaction": "a_u618119",
+            "B_transaction": "b_y404216",
+            "time_difference_seconds": 81.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_f869440",
+            "B_transaction": "b_c863896",
+            "time_difference_seconds": 82.0,
+            "amount_difference": 0.19
+        },
+        {
+            "A_transaction": "a_h392559",
+            "B_transaction": "b_z108808",
+            "time_difference_seconds": 82.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_b246942",
+            "B_transaction": "b_p494364",
+            "time_difference_seconds": 82.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_t829066",
+            "B_transaction": "b_y860028",
+            "time_difference_seconds": 82.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_o829168",
+            "B_transaction": "b_f683506",
+            "time_difference_seconds": 83.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_y982027",
+            "B_transaction": "b_m178591",
+            "time_difference_seconds": 83.0,
+            "amount_difference": 0.05
+        },
+        {
+            "A_transaction": "a_w806774",
+            "B_transaction": "b_h865486",
+            "time_difference_seconds": 83.0,
+            "amount_difference": 0.28
+        },
+        {
+            "A_transaction": "a_h167136",
+            "B_transaction": "b_w348313",
+            "time_difference_seconds": 84.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_i146228",
+            "B_transaction": "b_r379267",
+            "time_difference_seconds": 84.0,
+            "amount_difference": 0.18
+        },
+        {
+            "A_transaction": "a_n101773",
+            "B_transaction": "b_g903653",
+            "time_difference_seconds": 84.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_b515712",
+            "B_transaction": "b_t153562",
+            "time_difference_seconds": 84.0,
+            "amount_difference": 0.22
+        },
+        {
+            "A_transaction": "a_j616554",
+            "B_transaction": "b_v950501",
+            "time_difference_seconds": 85.0,
+            "amount_difference": 0.3
+        },
+        {
+            "A_transaction": "a_b272634",
+            "B_transaction": "b_d627731",
+            "time_difference_seconds": 86.0,
+            "amount_difference": 0.25
+        },
+        {
+            "A_transaction": "a_t563516",
+            "B_transaction": "b_x537385",
+            "time_difference_seconds": 86.0,
+            "amount_difference": 0.04
+        },
+        {
+            "A_transaction": "a_t813449",
+            "B_transaction": "b_f831193",
+            "time_difference_seconds": 86.0,
+            "amount_difference": 0.16
+        },
+        {
+            "A_transaction": "a_w347781",
+            "B_transaction": "b_u373887",
+            "time_difference_seconds": 86.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_j338536",
+            "B_transaction": "b_q518566",
+            "time_difference_seconds": 87.0,
+            "amount_difference": 0.2
+        },
+        {
+            "A_transaction": "a_k353480",
+            "B_transaction": "b_c128757",
+            "time_difference_seconds": 87.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_c245095",
+            "B_transaction": "b_a195592",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.23
+        },
+        {
+            "A_transaction": "a_n479781",
+            "B_transaction": "b_z441689",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.21
+        },
+        {
+            "A_transaction": "a_j560485",
+            "B_transaction": "b_y240674",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.01
+        },
+        {
+            "A_transaction": "a_f310548",
+            "B_transaction": "b_p650209",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.26
+        },
+        {
+            "A_transaction": "a_u450905",
+            "B_transaction": "b_u311245",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.3
+        },
+        {
+            "A_transaction": "a_n963333",
+            "B_transaction": "b_d904991",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_w162823",
+            "B_transaction": "b_r491493",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.13
+        },
+        {
+            "A_transaction": "a_e577079",
+            "B_transaction": "b_g133421",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.12
+        },
+        {
+            "A_transaction": "a_dup_s309505",
+            "B_transaction": "b_u701002",
+            "time_difference_seconds": 88.0,
+            "amount_difference": 0.08
+        },
+        {
+            "A_transaction": "a_q799539",
+            "B_transaction": "b_j649374",
+            "time_difference_seconds": 89.0,
+            "amount_difference": 0.24
+        },
+        {
+            "A_transaction": "a_e418897",
+            "B_transaction": "b_f267747",
+            "time_difference_seconds": 89.0,
+            "amount_difference": 0.1
+        },
+        {
+            "A_transaction": "a_w399607",
+            "B_transaction": "b_m573038",
+            "time_difference_seconds": 90.0,
+            "amount_difference": 0.11
+        },
+        {
+            "A_transaction": "a_v691912",
+            "B_transaction": "b_n254910",
+            "time_difference_seconds": 90.0,
+            "amount_difference": 0.09
+        }
+    ],
+    "unmatched_A": [
+        {
+            "id": "a_t377370",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_j183667",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_w684004",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_y149405",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_s182582",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_f377932",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_z595948",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_o246991",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r976638",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_b884309",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q265080",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h707040",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_t320861",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_i629959",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_f877236",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m140605",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_l772642",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q424308",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r233470",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q796101",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h598216",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_f943170",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q686075",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_y915451",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r938722",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n609232",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_c773971",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h309044",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_d915573",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_g179688",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j991597",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_z143064",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_i725113",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r232731",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_e768854",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_s760021",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j189318",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_o564226",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_z755420",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h779094",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_b273982",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_p644173",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n765620",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_p402218",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m639593",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_p755788",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u972565",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_c389666",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_q380150",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_v659543",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n252640",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_f278240",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_s413685",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u141337",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_v516716",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m114594",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x805000",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_d807617",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_k739717",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x262029",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n393328",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_z449709",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_c970127",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_h444519",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m546980",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r485415",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n986209",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_a196214",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_k265055",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_b806707",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_l550797",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_f235461",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_l192410",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_z388016",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q648141",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j364236",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_c410160",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n481995",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_j888939",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_b772324",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_w986982",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_l335445",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_w913894",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_i230521",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_l936020",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n731718",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x469685",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x812413",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_v919264",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u484123",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_s244383",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_c571832",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n627290",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_t855638",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_t770030",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_p124302",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u805188",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_l933510",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_a486251",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j935457",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u920934",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_d300051",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_k794395",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_y403042",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r934042",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h768933",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_p205428",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_f526673",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u702022",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n978292",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_z619447",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j576419",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_o779776",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u525187",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j710754",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_m819400",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_y724756",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q563303",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_c635167",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_n578987",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u540781",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x333507",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h583000",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x902674",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m560285",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_r619696",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m292811",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_g446305",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_k417915",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_j499152",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q621433",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x253011",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x537862",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x614426",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_q135466",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_c841521",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_b747847",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_q857273",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_o692447",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_m679549",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_p986392",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_i669408",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_k116418",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_h694223",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_x182237",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_u261771",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_a423241",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_a193972",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_k503951",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_v499226",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "a_m448354",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_dup_m434640",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "a_dup_h441716",
+            "reason": "No amount match"
+        },
+        {
+            "id": "a_dup_m482746",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "a_dup_r288667",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "a_dup_y676820",
+            "reason": "Unexpected unmatched case"
+        }
+    ],
+    "unmatched_B": [
+        {
+            "id": "b_t819373",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_v510929",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_j492459",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_f819827",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_l237061",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_m846219",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k291040",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k563995",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_q885226",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_c612128",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_d121015",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_i415948",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_y633609",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y409046",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_m782539",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_u895469",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_a737869",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_z935286",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_g210302",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_q914642",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_e550412",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_u111089",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_c907511",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_w912164",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_d980072",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y740085",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_s629728",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_d132452",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y765911",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_a920927",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_a223119",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_h457369",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_z474689",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_v141474",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_e743065",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_q917468",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_a185802",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_w874841",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_g446027",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_i764894",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_c530203",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k355908",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_a488258",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_j634930",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_q628520",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_c821807",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y703640",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k273125",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_r361882",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_q705060",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_e580501",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_u696766",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_i660705",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_p389702",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_b801913",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_o374759",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_m428607",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_s161101",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_t399130",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_l859517",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_g682091",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y645918",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_t896487",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_h411359",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_m497640",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y865651",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_u861338",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_j333315",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k101875",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_w652434",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_q584438",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k705032",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_c687064",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_v295396",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_near_r984878",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_i948731",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_m219867",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_u457183",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_t715277",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_near_k997479",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_l797877",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_j526434",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_z641473",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_l148314",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_g509056",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_p826629",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_m303104",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_m779870",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_r772539",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_y388928",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_k794264",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_z491240",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_u782331",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_l444912",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_q195923",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_c462268",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_d611980",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_o423300",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_v458953",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_n999739",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_d271348",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_w102050",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_g142404",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_a875892",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_d420659",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_h558132",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_extra_u736356",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_x621340",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_p139985",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_c955372",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_i955236",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_y865919",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_l364277",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_x156301",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_u191803",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_g343377",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_p872828",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_e270201",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_y200295",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_extra_t316763",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_e915146",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_l402599",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_r869595",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_i759096",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_d696310",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_o985689",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_h590058",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_q766572",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_extra_a300207",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_extra_f824788",
+            "reason": "No timestamp match"
+        },
+        {
+            "id": "b_extra_o374135",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_dup_u810087",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_m888983",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_v229482",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_dup_l874819",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_o924259",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_m226537",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_j700889",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_p938258",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_w640750",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_d443444",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_e862049",
+            "reason": "No amount match"
+        },
+        {
+            "id": "b_dup_e729054",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_r241264",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_d321243",
+            "reason": "Unexpected unmatched case"
+        },
+        {
+            "id": "b_dup_x632724",
+            "reason": "Unexpected unmatched case"
+        }
+    ],
+    "summary": {
+        "total_A": 510,
+        "total_B": 500,
+        "matched_count": 354,
+        "unmatched_A_count": 156,
+        "unmatched_B_count": 146
+    }
+}
